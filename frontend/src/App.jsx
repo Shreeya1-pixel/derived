@@ -18,7 +18,7 @@ function App() {
       <BrowserRouter>
         <Layout>
           <Routes>
-            <Route path="/" element={<Navigate to="/risk-summary" replace />} /> {/* Default to Risk Summary as per Image 1 prominence */}
+            <Route path="/" element={<Navigate to="/add-artifact" replace />} />
             <Route path="/overview" element={<Overview />} />
             <Route path="/risk-summary" element={<RiskSummary />} />
             <Route path="/remediation" element={<Remediation />} />
